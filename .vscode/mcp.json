@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "my-mcp-server": {
+      "type": "stdio",
+      "command": "/gfs/cos/v8/home/awaskuma/myenv/bin/python3",
+      "args": ["/lus01/rd/awakumar/projects/personal/MCP/weather_mcp.py"]
+    }
+  }
+}
